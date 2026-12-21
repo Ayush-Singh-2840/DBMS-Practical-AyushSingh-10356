@@ -1,0 +1,87 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_3_Q3_1.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — CREATE
+
+Result 8 — INSERT (3 affected)
+
+Result 9 — INSERT (12 affected)
+
+Result 10 — INSERT (16 affected)
+
+Result 11 — INSERT (22 affected)
+
+Result 12 — INSERT (34 affected)
+
+Result 13 — ALTER (34 affected)
+
+Result 14 — ALTER (34 affected)
+
+Result 15 — UPDATE (35 affected)
+
+Result 16 — UPDATE (36 affected)
+
+Result 17 — DELETE (37 affected)
+
+Result 18 — CREATE (37 affected)
+
+Result 19 — DROP (37 affected)
+
+Result 20 — DO (37 affected)
+
+Result 21 — SELECT (37 affected)
+table_name | records
+Department | 3
+Student | 8
+Faculty | 4
+Course | 6
+Enrollment | 12
+(5 row(s))
+
+Result 22 — SELECT (37 affected)
+student_id | name | dept_name | phone
+1 | Aman | CSE | 9000000010
+2 | Riya | CSE | NULL
+3 | Neha | CSE | NULL
+4 | Kabir | ECE | NULL
+5 | Isha | ECE | NULL
+6 | Arjun | ME | NULL
+7 | Sana | ME | NULL
+8 | Dev | CSE | NULL
+(8 row(s))
+
+Result 23 — SELECT (37 affected)
+student_id | course_id | grade
+1 | 101 | A
+1 | 102 | A
+2 | 101 | B
+2 | 103 | A
+3 | 102 | A
+4 | 104 | B
+4 | 105 | A
+5 | 104 | A
+5 | 105 | B
+6 | 106 | A
+7 | 106 | B
+8 | 103 | A
+(12 row(s))
+
+Database notices:
+NOTICE: Invalid age rejected by CHECK.
+NOTICE: Unknown student rejected by FOREIGN KEY.
+NOTICE: Duplicate email rejected by UNIQUE.

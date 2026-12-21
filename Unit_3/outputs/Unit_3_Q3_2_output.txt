@@ -1,0 +1,65 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_3_Q3_2.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — INSERT (4 affected)
+
+Result 8 — INSERT (9 affected)
+
+Result 9 — INSERT (13 affected)
+
+Result 10 — INSERT (19 affected)
+
+Result 11 — SELECT (19 affected)
+customer_id | name | orders_count | total_spent
+1 | Aman | 2 | 3000.00
+2 | Riya | 1 | 500.00
+3 | Neha | 1 | 400.00
+4 | Kabir | 0 | 0
+(4 row(s))
+
+Result 12 — SELECT (19 affected)
+product_id | name
+15 | Headphones
+(1 row(s))
+
+Result 13 — SELECT (19 affected)
+order_id | order_total
+101 | 1800.00
+(1 row(s))
+
+Result 14 — SELECT (19 affected)
+month | revenue
+2026-10 | 2300.00
+2026-11 | 1600.00
+(2 row(s))
+
+Result 15 — SELECT (19 affected)
+category | units | sales
+Electronics | 5 | 3200.00
+Stationery | 15 | 700.00
+(2 row(s))
+
+Result 16 — SELECT (19 affected)
+category | sales
+Electronics | 3200.00
+(1 row(s))
+
+Result 17 — SELECT (19 affected)
+customer_id | name | total_spent
+1 | Aman | 3000.00
+(1 row(s))
