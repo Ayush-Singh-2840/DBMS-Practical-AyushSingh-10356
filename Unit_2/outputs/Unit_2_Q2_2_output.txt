@@ -1,0 +1,42 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_2_Q2_2.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — CREATE
+
+Result 8 — INSERT (2 affected)
+
+Result 9 — INSERT (3 affected)
+
+Result 10 — INSERT (4 affected)
+
+Result 11 — INSERT (6 affected)
+
+Result 12 — INSERT (10 affected)
+
+Result 13 — DO (10 affected)
+
+Result 14 — SELECT (10 affected)
+name | score
+Aman | 4
+Riya | 2
+(2 row(s))
+
+Database notices:
+NOTICE: Rejected duplicate student ID (entity integrity).
+NOTICE: Rejected nonexistent student (referential integrity).
+NOTICE: Rejected option Z (domain integrity).

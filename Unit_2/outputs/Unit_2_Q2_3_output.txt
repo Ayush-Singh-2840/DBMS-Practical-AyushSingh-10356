@@ -1,0 +1,79 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_2_Q2_3.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — INSERT (2 affected)
+
+Result 8 — INSERT (6 affected)
+
+Result 9 — INSERT (10 affected)
+
+Result 10 — INSERT (15 affected)
+
+Result 11 — SELECT (15 affected)
+dept_id | dept_name
+1 | CSE
+(1 row(s))
+
+Result 12 — SELECT (15 affected)
+student_id | name
+1 | Aman
+2 | Riya
+4 | Kabir
+(3 row(s))
+
+Result 13 — SELECT (15 affected)
+student_id | course_id | grade
+1 | 10 | A
+2 | 10 | A
+(2 row(s))
+
+Result 14 — SELECT (15 affected)
+student_id | name
+1 | Aman
+2 | Riya
+(2 row(s))
+
+Result 15 — SELECT (15 affected)
+course_id
+10
+11
+12
+(3 row(s))
+
+Result 16 — SELECT (15 affected)
+course_id | title
+13 | Signals
+(1 row(s))
+
+Result 17 — SELECT (15 affected)
+course_id
+10
+11
+(2 row(s))
+
+Result 18 — SELECT (15 affected)
+student_id | name
+1 | Aman
+(1 row(s))
+
+Result 19 — SELECT (15 affected)
+student_id | name
+1 | Aman
+2 | Riya
+4 | Kabir
+(3 row(s))
