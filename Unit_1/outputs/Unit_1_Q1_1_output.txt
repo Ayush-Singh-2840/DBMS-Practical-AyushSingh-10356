@@ -1,0 +1,45 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_1_Q1_1.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — INSERT (2 affected)
+
+Result 8 — INSERT (5 affected)
+
+Result 9 — INSERT (8 affected)
+
+Result 10 — INSERT (11 affected)
+
+Result 11 — CREATE (11 affected)
+
+Result 12 — SELECT (11 affected)
+student_id | name | title | grade
+101 | Aman | DBMS | A
+102 | Riya | DBMS | B
+103 | Neha | Marketing | A
+(3 row(s))
+
+Result 13 — ALTER (11 affected)
+
+Result 14 — CREATE (11 affected)
+
+Result 15 — SELECT (11 affected)
+student_id | name | title | grade
+101 | Aman | DBMS | A
+102 | Riya | DBMS | B
+103 | Neha | Marketing | A
+(3 row(s))

@@ -1,0 +1,41 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_1_Q1_2.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — CREATE
+
+Result 7 — CREATE
+
+Result 8 — INSERT (2 affected)
+
+Result 9 — INSERT (4 affected)
+
+Result 10 — INSERT (6 affected)
+
+Result 11 — INSERT (8 affected)
+
+Result 12 — INSERT (10 affected)
+
+Result 13 — SELECT (10 affected)
+appointment_id | patient | doctor | visit_at | status | amount | paid
+101 | Aarav | Dr. Sharma | 2026-12-10T04:30:00.000Z | Completed | 500.00 | true
+102 | Isha | Dr. Rao | 2026-12-10T05:30:00.000Z | Completed | 700.00 | false
+(2 row(s))
+
+Result 14 — SELECT (10 affected)
+prescription_id | appointment_id | medicine | dosage
+1 | 101 | Medicine A | As prescribed
+2 | 102 | Medicine B | As prescribed
+(2 row(s))
