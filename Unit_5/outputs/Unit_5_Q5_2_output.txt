@@ -1,0 +1,81 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_5_Q5_2.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — CREATE
+
+Result 6 — REVOKE
+
+Result 7 — CREATE
+
+Result 8 — INSERT (3 affected)
+
+Result 9 — CREATE (3 affected)
+
+Result 10 — CREATE (3 affected)
+
+Result 11 — CREATE (3 affected)
+
+Result 12 — REVOKE (3 affected)
+
+Result 13 — REVOKE (3 affected)
+
+Result 14 — GRANT (3 affected)
+
+Result 15 — GRANT (3 affected)
+
+Result 16 — GRANT (3 affected)
+
+Result 17 — GRANT (3 affected)
+
+Result 18 — GRANT (3 affected)
+
+Result 19 — SET (3 affected)
+
+Result 20 — UPDATE (4 affected)
+
+Result 21 — UPDATE (5 affected)
+
+Result 22 — DO (5 affected)
+
+Result 23 — RESET (5 affected)
+
+Result 24 — SET (5 affected)
+
+Result 25 — DELETE (6 affected)
+
+Result 26 — RESET (6 affected)
+
+Result 27 — SET (6 affected)
+
+Result 28 — SELECT (6 affected)
+audit_id | product_id | operation | old_stock | new_stock | old_price | new_price | changed_at | changed_by
+1 | 1 | UPDATE | 15 | 12 | 1000.00 | 1100.00 | 2026-12-21T17:08:21.136Z | inventory_manager
+2 | 2 | UPDATE | 25 | 25 | 400.00 | 450.00 | 2026-12-21T17:08:21.136Z | inventory_manager
+3 | 3 | DELETE | 40 | NULL | 100.00 | NULL | 2026-12-21T17:08:21.136Z | dbms_admin
+(3 row(s))
+
+Result 29 — DO (6 affected)
+
+Result 30 — RESET (6 affected)
+
+Result 31 — SELECT (6 affected)
+product_id | name | stock | price
+1 | Keyboard | 12 | 1100.00
+2 | Mouse | 25 | 450.00
+(2 row(s))
+
+Database notices:
+NOTICE: Manager DELETE denied.
+NOTICE: Manager audit DELETE denied.
+NOTICE: Auditor UPDATE denied.

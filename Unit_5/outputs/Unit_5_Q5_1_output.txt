@@ -1,0 +1,49 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_5_Q5_1.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — CREATE
+
+Result 5 — INSERT (3 affected)
+
+Result 6 — CREATE (3 affected)
+
+Result 7 — CREATE (3 affected)
+
+Result 8 — SELECT (3 affected)
+calculated_net_salary
+33000
+(1 row(s))
+
+Result 9 — CALL (3 affected)
+
+Result 10 — CALL (3 affected)
+
+Result 11 — CALL (3 affected)
+
+Result 12 — DO (3 affected)
+
+Result 13 — SELECT (3 affected)
+transaction_id | name | department | pay_month | net_salary
+1 | Aman | IT | 2026-12-01T00:00:00.000Z | 33000.00
+2 | Riya | IT | 2026-12-01T00:00:00.000Z | 43000.00
+3 | Neha | HR | 2026-12-01T00:00:00.000Z | 30500.00
+(3 row(s))
+
+Database notices:
+NOTICE: Payroll processed for 2 employee(s)
+NOTICE: Payroll processed for 1 employee(s)
+NOTICE: Payroll already processed for employee 1
+NOTICE: Payroll already processed for employee 2
+NOTICE: Payroll processed for 0 employee(s)
+NOTICE: Rejected negative deduction.
+NOTICE: Rejected unknown department.
+NOTICE: Rejected non-first-day pay month.
