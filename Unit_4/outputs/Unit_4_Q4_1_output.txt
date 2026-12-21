@@ -1,0 +1,46 @@
+DBMS PRACTICAL EXECUTION EVIDENCE
+Name: Ayush Singh | Roll Number: 10356
+Script: Unit_4_Q4_1.sql
+Database engine: PostgreSQL 19.0 (PGlite 0.6.4) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit
+Status: EXECUTED SUCCESSFULLY
+
+Result 1 — CREATE
+
+Result 2 — SET
+
+Result 3 — CREATE
+
+Result 4 — INSERT (4 affected)
+
+Result 5 — SELECT (4 affected)
+student_id | student_name | dept_id | dept_name | course_id | course_name | faculty_id | faculty_name | grade
+1 | Aman | 10 | CSE | 101 | DBMS | 201 | Dr. Rao | A
+1 | Aman | 10 | CSE | 102 | DSA | 202 | Dr. Das | B
+2 | Riya | 10 | CSE | 101 | DBMS | 201 | Dr. Rao | A
+3 | Neha | 20 | ECE | 103 | Circuits | 203 | Dr. Sen | B
+(4 row(s))
+
+Result 6 — SELECT (4 affected)
+student_id
+(0 row(s))
+
+Result 7 — SELECT (4 affected)
+course_id
+(0 row(s))
+
+Result 8 — SELECT (4 affected)
+dept_id
+(0 row(s))
+
+Result 9 — SELECT (4 affected)
+faculty_id
+(0 row(s))
+
+Result 10 — SELECT (4 affected)
+attributes | attribute_closure | is_candidate_key
+SID | SID,SName,DID,DName | false
+CID | CID,CName,FID,FName | false
+DID | DID,DName | false
+FID | FID,FName | false
+SID,CID | SID,CID,SName,DID,DName,CName,FID,FName,Grade | true
+(5 row(s))
